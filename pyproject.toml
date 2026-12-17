@@ -1,0 +1,21 @@
+[project]
+name = "ticketgenerator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "QuiGon189", email = "leshka189@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "docxcompose>=2.2.0",
+    "docxtpl>=0.20.2",
+    "pypdf>=7.4.0",
+]
+
+[project.scripts]
+ticketgenerator = "ticketgenerator:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

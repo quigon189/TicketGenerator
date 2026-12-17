@@ -1,0 +1,10 @@
+babel==2.19.0
+docxcompose==2.2.0
+docxtpl==0.20.2
+jinja2==3.1.6
+lxml==6.2.1
+markupsafe==3.0.4
+pypdf==7.4.0
+python-docx==1.2.0
+-e file:///home/admin/TicketGenerator
+typing-extensions==4.16.0
